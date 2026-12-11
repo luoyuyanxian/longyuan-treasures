@@ -1,0 +1,19 @@
+# 鸿蒙工程产物
+build/
+oh_modules/
+.hvigor/
+.hvigorcache/
+.localProperties
+.cxx/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# 后端依赖
+server/node_modules/
+
+# 工作记录（本地用）
+.workbuddy/

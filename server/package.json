@@ -1,0 +1,16 @@
+{
+  "name": "longyuan-treasures-server",
+  "version": "1.0.0",
+  "description": "陇原风物 HarmonyOS 应用的轻量 mock 后端，返回结构与前端 MockData 一致",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

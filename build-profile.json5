@@ -1,0 +1,56 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "/Users/luoyuyanxia/.ohos/config/default_LongyuanTreasures_QwYkMCrL_1AXXDLS0a0GEdAfVjMnQBbbE6bHAN18anY=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001BBFF915A7415B859C46888BD73F8732AEE3154CB6269E0DDACDAA176F4E7BBC6766B04A6BCF2135",
+          "profile": "/Users/luoyuyanxia/.ohos/config/default_LongyuanTreasures_QwYkMCrL_1AXXDLS0a0GEdAfVjMnQBbbE6bHAN18anY=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "/Users/luoyuyanxia/.ohos/config/default_LongyuanTreasures_QwYkMCrL_1AXXDLS0a0GEdAfVjMnQBbbE6bHAN18anY=.p12",
+          "storePassword": "0000001BADC14AE680139C8B83C1101B40EF1D5AD854CE2D5BEEDD9A35E26FB2587CF4DA01F2A49602D187"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "6.1.1(24)",
+        "compatibleSdkVersion": "6.1.1(24)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

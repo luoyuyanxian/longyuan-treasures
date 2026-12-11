@@ -1,0 +1,48 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "陇原风物 - 甘肃文旅与特产商城"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "陇原风物主入口"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "陇原风物"
+    },
+    {
+      "name": "app_name",
+      "value": "陇原风物"
+    },
+    {
+      "name": "app_slogan",
+      "value": "丝路风情 · 陇原好物"
+    },
+    {
+      "name": "tab_home",
+      "value": "首页"
+    },
+    {
+      "name": "tab_scenic",
+      "value": "景点"
+    },
+    {
+      "name": "tab_goods",
+      "value": "特产"
+    },
+    {
+      "name": "tab_mine",
+      "value": "我的"
+    },
+    {
+      "name": "search_hint",
+      "value": "搜索景点、特产"
+    },
+    {
+      "name": "internet_reason",
+      "value": "用于加载景点与特产的实景图片"
+    }
+  ]
+}
